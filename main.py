@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import Dict, List, Tuple
 
-from backend.solver import solve
+from solver import solve
 
 app = FastAPI()
 
