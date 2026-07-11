@@ -20,6 +20,8 @@ def prune_cells(
 
     for region_name, region_cells in regions.items():
         if cell in region_cells:
+            remaining_cells = [c for c in region_cells if c != cell]
+            blocked_cells.extend(remaining_cells)
             continue
 
         remaining: List[Tuple[int, int]] = []
